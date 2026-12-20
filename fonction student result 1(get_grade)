@@ -1,0 +1,11 @@
+def get_grade (note):
+    if note >20:
+        return ("it's inpossible")
+    elif note >= 16:
+        return ("excellent")
+    elif note >= 14:
+        return ("very good")
+    elif note >= 10:
+        return ("passed")
+    else:
+        return ("failed")
