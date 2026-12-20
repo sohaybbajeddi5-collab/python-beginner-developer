@@ -1,0 +1,17 @@
+name=input("enter your name: ")
+note1=float(input("enter the first note: "))
+note2=float(input("enter the second note: "))
+note3=float(input("enter the third note: "))
+
+def student_result (name, note1, note2, note3):
+    if note1 < 0 or note1 > 20 :
+        return ("the first note is invalid")
+    if note2 < 0 or note2 > 20 :
+            return ("the second note is invalid")
+    if note3 < 0 or note3 > 20 :
+            return ("the third note is invalid")
+    student_name = name
+    average = student_average(note1,note2,note3)
+    result = get_grade(average)
+    return (f"the student name is {student_name} \n and his average is {average}\n and his result is {result}")
+#print (student_result(name, note1, note2, note3))
